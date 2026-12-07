@@ -1,0 +1,134 @@
+
+body{
+    font-family: Arial, sans-serif;
+    margin: 0;
+}
+
+/* Brand Logo */
+/* .brand-logo {
+    display: inline-block;
+    width:25px;
+    height: 25px;
+    background-color: #c4470a;
+    border-radius: 6px;
+    vertical-align: middle;
+    margin-right: 5px;
+} */
+
+.brand-image {
+    width: 30px;
+    height: auto;
+    object-fit: contain; 
+    background-color: #FCE4EC;
+    padding: 2px;
+    border-radius: 50%;
+}
+
+
+/* Brand Name */
+.navbar-brand {
+    color: rgb(199, 39, 65);
+    font-size: 18px;
+    font-weight: bold;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.navbar-brand:hover{
+    color: rgb(199, 39, 65);
+    
+}
+
+
+
+/* Navigation Links */
+.nav-link {
+    color: #222;
+    font-size: 14px;
+}
+
+/* Cart Button */
+.cart-btn {
+    border: 1px solid #222;
+    font-size: 13px;
+    padding: 8px 16px;
+}
+
+
+
+/* ============HERO SECTION========== */
+
+/* Hero Background */
+.hero-section {
+    background-color: #fff5f7;
+}
+
+/* Promotional Badge */
+.hero-badge {
+    background-color: #fce4ec;
+    color: #c72741;
+    font-weight: 500;
+}
+
+/* Brand Text */
+.brand-text {
+    color: #c72741;
+}
+
+
+/* Brand Button */
+.btn-brand{
+    background-color: #c72741;
+    color: #fff;
+    border: 1px solid #c72741;
+}
+
+.btn-brand:hover{
+    background-color: #A91F36;
+    border-color: #A91F36;
+    color: #fff;
+}
+
+/* Hero Video */
+.hero-video {
+    width: 100%;
+    height: 430px;
+    object-fit: cover;
+}
+
+/* Order Notification Icon */
+
+.order-icon{
+    width: 40px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    background-color: #FCE4EC;
+    color: #c72741;
+    font-size: 20px;
+}
+
+
+/* Mobile Responsiveness */
+@media (max-width: 768px) {
+        .hero-video {
+            height: 300px;
+        }
+    
+}
+
+
+/* Food Cards */
+.cards {
+    border: none;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.card-img-top {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
