@@ -120,7 +120,7 @@ body{
 
 
 /* Food Cards */
-.cards {
+.card {
     border: none;
     border-radius: 15px;
     overflow: hidden;
