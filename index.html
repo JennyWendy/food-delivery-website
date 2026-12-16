@@ -200,7 +200,8 @@
 
                             <div class="d-flex justify-content-between align-items-center">
                                 <h5 class="fw-bold mb-0" >₦4,500</h5>
-                                <button class="btn btn-brand btn-sm">
+                                <button class="btn btn-brand btn-sm add-to-cart" data-name="Golden Crust Meat Pie" data-price="4500">
+
                                     <i class="bi bi-plus-lg"></i>
                                     Add
                                 </button>
@@ -225,7 +226,7 @@
 
                             <div class="d-flex justify-content-between align-items-center">
                                 <h5 class="fw-bold mb-0" >₦30,000 / 6 inches</h5>
-                                <button class="btn btn-brand btn-sm">
+                                <button class="btn btn-brand btn-sm add-to-cart" data-name="Fresh Strawberry Cake" data-price="3000">
                                     <i class="bi bi-plus-lg"></i>
                                     Add
                                 </button>
@@ -250,7 +251,7 @@
 
                             <div class="d-flex justify-content-between align-items-center">
                                 <h5 class="fw-bold mb-0" >₦6,000</h5>
-                                <button class="btn btn-brand btn-sm">
+                                <button class="btn btn-brand btn-sm add-to-cart" data-name="Classic Chicken Burger" data-price="6000">
                                     <i class="bi bi-plus-lg"></i>
                                     Add
                                 </button>
@@ -281,7 +282,7 @@
 
                             <div class="d-flex justify-content-between align-items-center">
                                 <h5 class="fw-bold mb-0" >₦2,000 / pack</h5>
-                                <button class="btn btn-brand btn-sm">
+                                <button class="btn btn-brand btn-sm add-to-cart" data-name="Crunchy Chin-chin" data-price="2000">
                                     <i class="bi bi-plus-lg"></i>
                                     Add
                                 </button>
@@ -306,7 +307,7 @@
 
                             <div class="d-flex justify-content-between align-items-center">
                                 <h5 class="fw-bold mb-0" >₦15,000 per / medium</h5>
-                                <button class="btn btn-brand btn-sm">
+                                <button class="btn btn-brand btn-sm add-to-cart" data-name="Cheesy Supreme Pizza" data-price="15000">
                                     <i class="bi bi-plus-lg"></i>
                                     Add
                                 </button>
@@ -331,7 +332,7 @@
 
                             <div class="d-flex justify-content-between align-items-center">
                                 <h5 class="fw-bold mb-0" >₦3,000 / bottle</h5>
-                                <button class="btn btn-brand btn-sm ">
+                                <button class="btn btn-brand btn-sm add-to-cart" data-name="Classic Chapman" data-price="3000">
                                     <i class="bi bi-plus-lg"></i>
                                     Add
                                 </button>
@@ -353,6 +354,63 @@
 
             <!--   Order Summary -->
                <div class="col-lg-4">
+                
+                <div class="card shadow-sm p-4">
+
+                    <h4 class="fw-bold mb-4">Order Summary</h4>
+
+               <!--  Selected Treats -->
+                 <div class="mb-4">
+                    <h6 class="fw-semibold mb-3">Your Items</h6>
+
+                    <div id="cart-items">
+                        <p class="text-secondary small mb-0">
+                            Your cart is empty. Add some delicious treats to get started!
+                        </p>
+                    </div>
+                 </div>
+
+                 <!-- Price Breakdown -->
+
+                 <div class="border-top pt-3">
+
+                   <!--  Subtotal -->
+                    <div class="d-flex justify-content-between mb-3">
+                        <span class="text-secondary">Subtotal</span>
+                        <span class="fw-semibold">₦0</span>
+                    </div>
+
+                    <!-- Delivery Fee -->
+                     <div class="d-flex justify-content-between mb-3">
+                        <span class="text-secondary">Delivery Fee</span>
+                        <span class="fw-semibold" id="delivery-fee">To be calculated</span>
+                     </div>
+
+                     <!-- Total -->
+                      <div class="d-flex justify-content-between border-top pt-3">
+                        <h5 class="fw-bold">Total</h5>
+                        <h5 class="fw-bold" id="cart-total">₦0</h5>
+                      </div>
+                 </div>
+
+                 <!-- Checkout Button -->
+                  <div class="mt-4">
+
+                    <button class="btn btn-brand btn-lg w-100">
+                        Proceed to Checkout
+                        <i class="bi bi-arrow-right ms-2"></i>
+                    </button>
+
+                    <p class="text-center small text-secondary mt-3 mb-0 ">
+                        Thank you for choosing Tito's Tasty Treats❤️
+                    </p>
+                  </div>
+
+
+                </div>
+
+
+
 
                </div>
                <!-- End of Order Summary -->
@@ -362,6 +420,7 @@
               
         </div>
       </section>
+     <!--  End of Today's Menu Section -->
     
 
 
